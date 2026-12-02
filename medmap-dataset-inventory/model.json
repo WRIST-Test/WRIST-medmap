@@ -1,7 +1,7 @@
 {
   "packageType": "datasetInventory",
   "version": "0.0.5",
-  "nextId": 68,
+  "nextId": 69,
   "name": "medmap-dataset-inventory",
   "description": "Making secondary care medicines data research ready (MEDMAP): https://theprsb.org/medmap/",
   "inventory": {
@@ -580,7 +580,12 @@
       }
     ]
   },
-  "acceptedIssues": {},
+  "acceptedIssues": {
+    "1": {
+      "kind": "newDataset",
+      "result": "D068"
+    }
+  },
   "concept": [
     {
       "type": "item",
@@ -1263,6 +1268,14 @@
       "name": "D067",
       "values": {
         "dataset_name": "test 2"
+      }
+    },
+    {
+      "type": "item",
+      "name": "D068",
+      "values": {
+        "dataset_name": "test",
+        "specification_link": "test"
       }
     },
     {
