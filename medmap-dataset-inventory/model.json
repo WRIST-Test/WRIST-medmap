@@ -657,13 +657,6 @@
     },
     {
       "type": "item",
-      "name": "D066",
-      "values": {
-        "dataset_name": "Test"
-      }
-    },
-    {
-      "type": "item",
       "name": "D003",
       "values": {
         "dataset_name": "Drugs Patient Level Contract Monitoring (DrPLCM), \"High Cost Drugs\"",
