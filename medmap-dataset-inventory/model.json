@@ -1,7 +1,7 @@
 {
   "packageType": "datasetInventory",
   "version": "0.0.1",
-  "nextId": 67,
+  "nextId": 68,
   "name": "medmap-dataset-inventory",
   "description": "Making secondary care medicines data research ready (MEDMAP): https://theprsb.org/medmap/",
   "inventory": {
@@ -1235,6 +1235,13 @@
       "values": {
         "dataset_name": "NDRS National Cancer Patient Experience Survey (CPES)",
         "dataset_category": "No clear medicines data"
+      }
+    },
+    {
+      "type": "item",
+      "name": "D067",
+      "values": {
+        "dataset_name": "test 2"
       }
     },
     {
