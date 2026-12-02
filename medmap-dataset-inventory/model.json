@@ -12,7 +12,7 @@
       {
         "prefix": "REF",
         "width": 2,
-        "nextId": 13
+        "nextId": 14
       }
     ],
     "headings": [
@@ -1338,6 +1338,13 @@
       "values": {
         "dataset_name": "NICE guidance",
         "dataset_category": "Terminologies and classifications"
+      }
+    },
+    {
+      "type": "item",
+      "name": "REF13",
+      "values": {
+        "dataset_name": "test 3"
       }
     }
   ]
