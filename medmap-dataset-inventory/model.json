@@ -1,7 +1,7 @@
 {
   "packageType": "datasetInventory",
   "version": "0.0.1",
-  "nextId": 66,
+  "nextId": 67,
   "name": "medmap-dataset-inventory",
   "description": "Making secondary care medicines data research ready (MEDMAP): https://theprsb.org/medmap/",
   "inventory": {
@@ -653,6 +653,13 @@
         "conformance_to_specification": "Not yet assessed",
         "conformance_evidence": "No evidence yet for the current collection. In the earlier COVID-19 ePMA collection, route, dose unit and frequency were 0% complete and end date 27% (BHF dashboard, Nov 2025)",
         "notes": "Two parts: Prescribing (49 data elements, 8 Mandatory) and Medicines Administration (34 data elements, 9 Mandatory), from the NHS Data Dictionary July 2026 release; PERSON BIRTH DATE was removed in 2026. Indication is recorded in the Prescribing part only. Technical specification: extraction contents v1.4 (linked from the DAPB4005 page). Replaces the COVID-19 ePMA collection (2019–2023). Event feedback (12 Nov) suggested some trusts may not have submitted for around 12 months; unconfirmed"
+      }
+    },
+    {
+      "type": "item",
+      "name": "D066",
+      "values": {
+        "dataset_name": "Test"
       }
     },
     {
