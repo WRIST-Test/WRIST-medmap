@@ -1,0 +1,2559 @@
+{
+  "packageType": "datasetInventory",
+  "version": "1.0.0",
+  "nextId": 43,
+  "name": "test-1",
+  "description": "",
+  "inventory": {
+    "formatVersion": 1,
+    "idPrefix": "G",
+    "idWidth": 3,
+    "headings": [
+      {
+        "id": "ungrouped",
+        "label": ""
+      }
+    ],
+    "lists": [],
+    "columns": [
+      {
+        "id": "row_id",
+        "type": "rowId",
+        "label": "ID",
+        "heading": "ungrouped"
+      },
+      {
+        "id": "column",
+        "type": "text",
+        "label": "Column",
+        "heading": "ungrouped"
+      },
+      {
+        "id": "group",
+        "type": "text",
+        "label": "Group",
+        "heading": "ungrouped"
+      },
+      {
+        "id": "what_it_records",
+        "type": "text",
+        "label": "What it records",
+        "heading": "ungrouped"
+      },
+      {
+        "id": "allowed_values",
+        "type": "text",
+        "label": "Allowed values",
+        "heading": "ungrouped"
+      },
+      {
+        "id": "mandatory",
+        "type": "text",
+        "label": "Mandatory",
+        "heading": "ungrouped"
+      },
+      {
+        "id": "why_it_is_needed",
+        "type": "text",
+        "label": "Why it is needed",
+        "heading": "ungrouped"
+      }
+    ],
+    "retiredColumnIds": [],
+    "guide": {
+      "intro": "",
+      "rules": []
+    },
+    "earlierVersions": [],
+    "publishHistory": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "notes": "First publication version (test)."
+      }
+    ],
+    "tab": {
+      "key": "",
+      "name": "Guide",
+      "rowWord": "guide"
+    },
+    "moreTabs": [
+      {
+        "key": "inventory",
+        "name": "Inventory",
+        "rowWord": "dataset",
+        "idPrefix": "D",
+        "idWidth": 3,
+        "extraIdSeries": [
+          {
+            "prefix": "REF",
+            "width": 2,
+            "nextId": 13
+          }
+        ],
+        "headings": [
+          {
+            "id": "identity",
+            "label": "Identity"
+          },
+          {
+            "id": "purpose",
+            "label": "Purpose"
+          },
+          {
+            "id": "content",
+            "label": "Content"
+          },
+          {
+            "id": "therapeutic_episode_model_tem_fields",
+            "label": "Therapeutic Episode Model (TEM) fields"
+          },
+          {
+            "id": "access_and_governance",
+            "label": "Access and governance"
+          },
+          {
+            "id": "coverage",
+            "label": "Coverage"
+          },
+          {
+            "id": "audit",
+            "label": "Audit"
+          }
+        ],
+        "lists": [
+          {
+            "id": "dataset_category",
+            "label": "Dataset category",
+            "values": [
+              "Core",
+              "Clear medicine content",
+              "Outcomes and diagnostics",
+              "No clear medicines data",
+              "Terminologies and classifications",
+              "Not known"
+            ]
+          },
+          {
+            "id": "purpose_of_collection",
+            "label": "Purpose of collection",
+            "values": [
+              "Direct care",
+              "Payment and contract monitoring",
+              "Commissioning",
+              "Audit and quality improvement",
+              "Regulatory",
+              "Research",
+              "Other",
+              "Not known"
+            ]
+          },
+          {
+            "id": "status",
+            "label": "Status",
+            "values": [
+              "Active",
+              "Discontinued",
+              "Not known"
+            ]
+          },
+          {
+            "id": "level_of_data",
+            "label": "Level of data",
+            "values": [
+              "Event",
+              "Episode",
+              "Domain",
+              "Mixed",
+              "Not known"
+            ]
+          },
+          {
+            "id": "medicines_alignment",
+            "label": "Medicines alignment",
+            "values": [
+              "Strong",
+              "Weak",
+              "Not known"
+            ]
+          },
+          {
+            "id": "tem_values",
+            "label": "TEM values",
+            "values": [
+              "Yes",
+              "Partial",
+              "No",
+              "Not known"
+            ]
+          },
+          {
+            "id": "medicines_coding",
+            "label": "Medicines coding",
+            "values": [
+              "dm+d",
+              "BNF",
+              "SNOMED CT",
+              "Other coded",
+              "Free text",
+              "Mixed",
+              "Not known"
+            ]
+          },
+          {
+            "id": "granularity",
+            "label": "Granularity",
+            "values": [
+              "Record level",
+              "Aggregated",
+              "Not known"
+            ]
+          },
+          {
+            "id": "patient_identifier_for_linkage",
+            "label": "Patient identifier for linkage",
+            "values": [
+              "NHS number at source, pseudonymised in the SDE",
+              "Pseudonymised",
+              "Local identifier",
+              "None",
+              "Not known"
+            ]
+          },
+          {
+            "id": "linkable_to_nhs_england_data",
+            "label": "Linkable to NHS England data",
+            "values": [
+              "Yes – already a DARS / National SDE product",
+              "Possible – governance work needed",
+              "No",
+              "Not known"
+            ]
+          },
+          {
+            "id": "population",
+            "label": "Population",
+            "values": [
+              "Adults",
+              "Children",
+              "Neonates",
+              "Adults and children",
+              "All ages",
+              "Not known"
+            ]
+          },
+          {
+            "id": "geographical_coverage",
+            "label": "Geographical coverage",
+            "values": [
+              "England",
+              "England and Wales",
+              "UK",
+              "Other UK nation",
+              "Regional",
+              "Local",
+              "Not known"
+            ]
+          },
+          {
+            "id": "governance_status",
+            "label": "Governance status",
+            "values": [
+              "DARS product available",
+              "Governance in place, not yet a DARS product",
+              "Governance work needed",
+              "No governance in place",
+              "Not known"
+            ]
+          },
+          {
+            "id": "how_to_access",
+            "label": "How to access",
+            "values": [
+              "Apply through NHS England (DARS)",
+              "Apply to another organisation",
+              "Open data, no application needed",
+              "Not currently available for research",
+              "Not known"
+            ]
+          },
+          {
+            "id": "in_national_sde",
+            "label": "In National SDE",
+            "values": [
+              "Y",
+              "N",
+              "Not known"
+            ]
+          },
+          {
+            "id": "conformance_to_specification",
+            "label": "Conformance to specification",
+            "values": [
+              "Conforms",
+              "Partly conforms",
+              "Does not conform",
+              "Not yet assessed",
+              "Not known"
+            ]
+          }
+        ],
+        "columns": [
+          {
+            "id": "row_id",
+            "type": "rowId",
+            "label": "ID",
+            "heading": "identity"
+          },
+          {
+            "id": "dataset_name",
+            "type": "text",
+            "label": "Dataset name",
+            "heading": "identity",
+            "required": true
+          },
+          {
+            "id": "dataset_category",
+            "type": "choice",
+            "list": "dataset_category",
+            "label": "Dataset category",
+            "heading": "identity",
+            "required": true
+          },
+          {
+            "id": "specification_link",
+            "type": "link",
+            "label": "Specification link",
+            "heading": "identity",
+            "required": true
+          },
+          {
+            "id": "parent_dataset",
+            "type": "text",
+            "label": "Parent dataset",
+            "heading": "identity"
+          },
+          {
+            "id": "data_controller",
+            "type": "text",
+            "label": "Data controller",
+            "heading": "identity",
+            "required": true
+          },
+          {
+            "id": "purpose_of_collection",
+            "type": "choice",
+            "list": "purpose_of_collection",
+            "label": "Purpose of collection",
+            "heading": "purpose",
+            "required": true
+          },
+          {
+            "id": "who_submits",
+            "type": "text",
+            "label": "Who submits",
+            "heading": "purpose"
+          },
+          {
+            "id": "who_uses_it",
+            "type": "text",
+            "label": "Who uses it",
+            "heading": "purpose"
+          },
+          {
+            "id": "data_flow_summary",
+            "type": "longText",
+            "label": "Data flow summary",
+            "heading": "purpose"
+          },
+          {
+            "id": "status",
+            "type": "choice",
+            "list": "status",
+            "label": "Status",
+            "heading": "purpose"
+          },
+          {
+            "id": "cautions",
+            "type": "longText",
+            "label": "Cautions",
+            "heading": "purpose"
+          },
+          {
+            "id": "level_of_data",
+            "type": "choice",
+            "list": "level_of_data",
+            "label": "Level of data",
+            "heading": "content"
+          },
+          {
+            "id": "medicines_alignment",
+            "type": "choice",
+            "list": "medicines_alignment",
+            "label": "Medicines alignment",
+            "heading": "content",
+            "required": true
+          },
+          {
+            "id": "tem_drug",
+            "type": "choice",
+            "list": "tem_values",
+            "label": "TEM: Drug",
+            "heading": "therapeutic_episode_model_tem_fields"
+          },
+          {
+            "id": "tem_dose",
+            "type": "choice",
+            "list": "tem_values",
+            "label": "TEM: Dose",
+            "heading": "therapeutic_episode_model_tem_fields"
+          },
+          {
+            "id": "tem_route",
+            "type": "choice",
+            "list": "tem_values",
+            "label": "TEM: Route",
+            "heading": "therapeutic_episode_model_tem_fields"
+          },
+          {
+            "id": "tem_dates",
+            "type": "choice",
+            "list": "tem_values",
+            "label": "TEM: Dates",
+            "heading": "therapeutic_episode_model_tem_fields"
+          },
+          {
+            "id": "tem_indication",
+            "type": "choice",
+            "list": "tem_values",
+            "label": "TEM: Indication",
+            "heading": "therapeutic_episode_model_tem_fields"
+          },
+          {
+            "id": "tem_outcome",
+            "type": "choice",
+            "list": "tem_values",
+            "label": "TEM: Outcome",
+            "heading": "therapeutic_episode_model_tem_fields"
+          },
+          {
+            "id": "medicines_coding",
+            "type": "choice",
+            "list": "medicines_coding",
+            "label": "Medicines coding",
+            "heading": "content"
+          },
+          {
+            "id": "granularity",
+            "type": "choice",
+            "list": "granularity",
+            "label": "Granularity",
+            "heading": "content",
+            "required": true
+          },
+          {
+            "id": "patient_identifier_for_linkage",
+            "type": "choice",
+            "list": "patient_identifier_for_linkage",
+            "label": "Patient identifier for linkage",
+            "heading": "content"
+          },
+          {
+            "id": "linkable_to_nhs_england_data",
+            "type": "choice",
+            "list": "linkable_to_nhs_england_data",
+            "label": "Linkable to NHS England data",
+            "heading": "access_and_governance"
+          },
+          {
+            "id": "population",
+            "type": "choice",
+            "list": "population",
+            "label": "Population",
+            "heading": "coverage"
+          },
+          {
+            "id": "geographical_coverage",
+            "type": "choice",
+            "list": "geographical_coverage",
+            "label": "Geographical coverage",
+            "heading": "coverage"
+          },
+          {
+            "id": "expected_coverage",
+            "type": "text",
+            "label": "Expected coverage",
+            "heading": "coverage"
+          },
+          {
+            "id": "coverage",
+            "type": "text",
+            "label": "Coverage",
+            "heading": "coverage"
+          },
+          {
+            "id": "known_restricting_factors",
+            "type": "longText",
+            "label": "Known restricting factors",
+            "heading": "coverage"
+          },
+          {
+            "id": "time_span",
+            "type": "text",
+            "label": "Time span",
+            "heading": "coverage"
+          },
+          {
+            "id": "update_frequency",
+            "type": "text",
+            "label": "Update frequency",
+            "heading": "coverage"
+          },
+          {
+            "id": "governance_status",
+            "type": "choice",
+            "list": "governance_status",
+            "label": "Governance status",
+            "heading": "access_and_governance",
+            "required": true
+          },
+          {
+            "id": "how_to_access",
+            "type": "choice",
+            "list": "how_to_access",
+            "label": "How to access",
+            "heading": "access_and_governance",
+            "required": true
+          },
+          {
+            "id": "access_link",
+            "type": "text",
+            "label": "Access Link",
+            "heading": "access_and_governance"
+          },
+          {
+            "id": "in_national_sde",
+            "type": "choice",
+            "list": "in_national_sde",
+            "label": "In National SDE",
+            "heading": "access_and_governance"
+          },
+          {
+            "id": "suggested_linkages_for_outcomes",
+            "type": "longText",
+            "label": "Suggested linkages for outcomes",
+            "heading": "access_and_governance"
+          },
+          {
+            "id": "decision_and_reason",
+            "type": "longText",
+            "label": "Decision and reason",
+            "heading": "audit",
+            "required": true
+          },
+          {
+            "id": "sources",
+            "type": "text",
+            "label": "Sources",
+            "heading": "audit",
+            "required": true
+          },
+          {
+            "id": "date_checked",
+            "type": "date",
+            "label": "Date checked",
+            "heading": "audit",
+            "required": true
+          },
+          {
+            "id": "conformance_to_specification",
+            "type": "choice",
+            "list": "conformance_to_specification",
+            "label": "Conformance to specification",
+            "heading": "audit"
+          },
+          {
+            "id": "conformance_evidence",
+            "type": "longText",
+            "label": "Conformance evidence",
+            "heading": "audit"
+          },
+          {
+            "id": "notes",
+            "type": "longText",
+            "label": "Notes",
+            "heading": "audit"
+          }
+        ],
+        "retiredColumnIds": [],
+        "nextId": 66,
+        "concept": [
+          {
+            "type": "item",
+            "name": "D001",
+            "values": {
+              "dataset_name": "Medicines Dispensed in Primary Care (NHSBSA data)",
+              "dataset_category": "Core",
+              "specification_link": "https://digital.nhs.uk/data-and-information/data-tools-and-services/data-services/medicines-dispensed-in-primary-care-nhsbsa-data",
+              "parent_dataset": "None",
+              "data_controller": "NHS England and Department of Health and Social Care (data owner: NHSBSA; processor: NHS England)",
+              "purpose_of_collection": "Payment and contract monitoring",
+              "who_submits": "Community pharmacies, appliance contractors and dispensing doctors, via reimbursement claims to NHSBSA; NHSBSA supplies the data to NHS England monthly",
+              "who_uses_it": "Researchers through the National SDE (e.g. BHF Data Science Centre, UK LLC); NHS England; commissioners",
+              "data_flow_summary": "Prescriber → dispenser → reimbursement claim to NHSBSA → NHS England (monthly) → National SDE / DARS",
+              "status": "Active",
+              "cautions": "Only items claimed for reimbursement: prescriptions issued but not dispensed, or dispensed but not claimed, are missing. The date is the processing month, not the dispensing date. No dose instructions, route or indication. Hospital outpatient prescriptions dispensed in the community may also appear in ePMA, so de-duplicate when combining",
+              "level_of_data": "Event",
+              "medicines_alignment": "Strong",
+              "tem_drug": "Yes",
+              "tem_dose": "Partial",
+              "tem_route": "No",
+              "tem_dates": "Partial",
+              "tem_indication": "No",
+              "tem_outcome": "No",
+              "medicines_coding": "dm+d",
+              "granularity": "Record level",
+              "patient_identifier_for_linkage": "NHS number at source, pseudonymised in the SDE",
+              "linkable_to_nhs_england_data": "Yes – already a DARS / National SDE product",
+              "population": "Not known",
+              "geographical_coverage": "England",
+              "expected_coverage": "All community pharmacies, appliance contractors and dispensing doctors in England submitting reimbursement claims, plus prescribing doctors claiming for medicines they personally administer",
+              "coverage": "Not known. About 94% of items have a pseudonymised patient ID (BHF dashboard, Nov 2025)",
+              "known_restricting_factors": "Limited to reimbursed items; about 6% of items cannot be linked to a patient",
+              "time_span": "1 April 2015 – ongoing",
+              "update_frequency": "Monthly; about 3 months' lag",
+              "governance_status": "DARS product available",
+              "how_to_access": "Apply through NHS England (DARS)",
+              "access_link": "https://digital.nhs.uk/services/data-access-request-service-dars/dars-products-and-services/data-set-catalogue/medicines-dispensed-in-primary-care-nhsbsa",
+              "in_national_sde": "Y",
+              "suggested_linkages_for_outcomes": "Linkable to other onboarded datasets in the National SDE. Most useful for outcomes: HES, Civil Registrations of Death, ePMA, GDPPR",
+              "decision_and_reason": "Core dataset: the fullest of the four in coverage and quality, record level, and already a DARS product. Shows medicines dispensed in the community, including after hospital discharge",
+              "sources": "Sources R001, R002, R021",
+              "date_checked": "2026-11-27",
+              "conformance_to_specification": "Not yet assessed",
+              "conformance_evidence": "BHF dashboard completeness (Nov 2025): most fields close to 100%; pseudonymised patient ID 93.9%; EPS prescription ID 83.7%; strength fields 94.8%",
+              "notes": "Version 2 of the data now includes medicines supplied under Patient Group Directions. Coded in both dm+d and BNF. Aggregate data is also published openly by NHSBSA (Prescription Cost Analysis, Open Data Portal)"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D002",
+            "values": {
+              "dataset_name": "Electronic Prescribing and Medicines Administration (ePMA) in Secondary Care",
+              "dataset_category": "Core",
+              "specification_link": "https://digital.nhs.uk/data-and-information/information-standards/governance/latest-activity/standards-and-collections/dapb4005-secondary-care-electronic-prescribing-and-medicines-administration-epma-data-collection",
+              "parent_dataset": "None",
+              "data_controller": "NHS England and Department of Health and Social Care (owning organisation: DHSC; processor: NHS England)",
+              "purpose_of_collection": "Research",
+              "who_submits": "NHS secondary care providers in England (acute, mental health, specialist and community hospitals), via weekly extracts from their main ePMA system",
+              "who_uses_it": "NHS England (medicines monitoring and optimisation); trusts (data quality and dm+d feedback reports); approved organisations and researchers through DARS and the National SDE",
+              "data_flow_summary": "Trust main ePMA system → weekly extract → NHS England Data Processing Service → de-identified (Token Person ID) → National SDE / DARS",
+              "status": "Active",
+              "cautions": "Only the trust's main ePMA system is collected; separate systems (e.g. cancer, maternity, intensive care) are not. One prescription can have many administration records. Indication, dose, route and dates are Required, not Mandatory, so may be missing. Hospital outpatient prescriptions dispensed in the community may also appear in NHSBSA data, so de-duplicate when combining",
+              "level_of_data": "Event",
+              "medicines_alignment": "Strong",
+              "tem_drug": "Yes",
+              "tem_dose": "Yes",
+              "tem_route": "Yes",
+              "tem_dates": "Yes",
+              "tem_indication": "Partial",
+              "tem_outcome": "No",
+              "medicines_coding": "dm+d",
+              "granularity": "Record level",
+              "patient_identifier_for_linkage": "NHS number at source, pseudonymised in the SDE",
+              "linkable_to_nhs_england_data": "Yes – already a DARS / National SDE product",
+              "population": "Not known",
+              "geographical_coverage": "England",
+              "expected_coverage": "All NHS secondary care providers in England (acute, mental health, specialist and community) that record medicines on an ePMA system",
+              "coverage": "Not known for the current collection",
+              "known_restricting_factors": "Main ePMA system only; not all providers have ePMA, or have it across all wards; some providers may not yet be submitting",
+              "time_span": "Weekly collection from 13 January 2025; historic data from 1 June 2018 (DARS)",
+              "update_frequency": "Weekly",
+              "governance_status": "DARS product available",
+              "how_to_access": "Apply through NHS England (DARS)",
+              "access_link": "https://digital.nhs.uk/services/data-access-request-service-dars/dars-products-and-services/data-set-catalogue/electronic-prescribing-and-medicines-administration-epma-in-secondary-care",
+              "in_national_sde": "Y",
+              "suggested_linkages_for_outcomes": "Linkable to other onboarded datasets in the National SDE. Most useful for outcomes: HES APC, Civil Registrations of Death, Medicines Dispensed in Primary Care (NHSBSA)",
+              "decision_and_reason": "Core dataset: the main national source of hospital prescribing and administration data. Record level, with governance in place and already a DARS product, but likely incomplete",
+              "sources": "Sources R003, R004, R005, R006, R007, R021, R022, R024",
+              "date_checked": "2026-11-27",
+              "conformance_to_specification": "Not yet assessed",
+              "conformance_evidence": "No evidence yet for the current collection. In the earlier COVID-19 ePMA collection, route, dose unit and frequency were 0% complete and end date 27% (BHF dashboard, Nov 2025)",
+              "notes": "Two parts: Prescribing (49 data elements, 8 Mandatory) and Medicines Administration (34 data elements, 9 Mandatory), from the NHS Data Dictionary July 2026 release; PERSON BIRTH DATE was removed in 2026. Indication is recorded in the Prescribing part only. Technical specification: extraction contents v1.4 (linked from the DAPB4005 page). Replaces the COVID-19 ePMA collection (2019–2023). Event feedback (12 Nov) suggested some trusts may not have submitted for around 12 months; unconfirmed"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D003",
+            "values": {
+              "dataset_name": "Drugs Patient Level Contract Monitoring (DrPLCM), \"High Cost Drugs\"",
+              "dataset_category": "Core",
+              "specification_link": "https://digital.nhs.uk/binaries/content/assets/website-assets/isce/contract-monitoring/version-2.0/2212742020specification.pdf",
+              "parent_dataset": "None",
+              "data_controller": "Not stated in sources. Data is exchanged between providers and commissioners (NHS England and ICBs); to confirm",
+              "purpose_of_collection": "Payment and contract monitoring",
+              "who_submits": "NHS and independent sector providers operating under the NHS Standard Contract",
+              "who_uses_it": "Commissioners (NHS England specialised commissioning, ICBs), DSCROs and CSUs; provider contracting, finance and pharmacy teams",
+              "data_flow_summary": "Provider → monthly file via the Data Landing Portal → DSCRO → commissioners (NHS England, ICBs) → National Commissioning Data Repository",
+              "status": "Active",
+              "cautions": "Collected to pay for drugs, not for clinical use. Covers high-cost drugs excluded from tariff only. Route and indication are only expected at providers with e-prescribing or electronic patient records. The dm+d code is optional until a provider is dm+d-enabled. Each monthly file replaces earlier submissions for the same months",
+              "level_of_data": "Event",
+              "medicines_alignment": "Strong",
+              "tem_drug": "Yes",
+              "tem_dose": "Partial",
+              "tem_route": "Partial",
+              "tem_dates": "Partial",
+              "tem_indication": "Partial",
+              "tem_outcome": "No",
+              "medicines_coding": "Mixed",
+              "granularity": "Record level",
+              "patient_identifier_for_linkage": "Not known",
+              "linkable_to_nhs_england_data": "Possible – governance work needed",
+              "population": "Not known",
+              "geographical_coverage": "England",
+              "expected_coverage": "All NHS and independent sector providers under the NHS Standard Contract that supply high-cost drugs excluded from tariff",
+              "coverage": "Not known",
+              "known_restricting_factors": "Not available for research. Route and indication depend on the provider having e-prescribing or electronic patient records; not all providers are dm+d-enabled",
+              "time_span": "Version 2.0 effective from 1 September 2021 (full conformance 1 October 2021); version 1.5 first published December 2018",
+              "update_frequency": "Monthly",
+              "governance_status": "No governance in place",
+              "how_to_access": "Not currently available for research",
+              "access_link": "None",
+              "in_national_sde": "N",
+              "suggested_linkages_for_outcomes": "Not currently linkable through the National SDE; would need a governance route to become a DARS product. Once onboarded, most useful for outcomes: HES APC and HES OP (via the spell and attendance identifiers), Civil Registrations of Death, ePMA",
+              "decision_and_reason": "Core dataset: national record-level data on high-cost hospital drugs, which other datasets capture poorly. No route to research use yet, so the project will work on its data dictionary; the PID treats it as the test case for a research-ready collection",
+              "sources": "Sources R008, R009, R010, R011, R012, R023, R024",
+              "date_checked": "2026-11-27",
+              "conformance_to_specification": "Not yet assessed",
+              "conformance_evidence": "No formal assessment. At the 12 Nov event, NHS England London specialised commissioning reported that high-cost drug data quality is poor, with key fields often not completed (unverified)",
+              "notes": "v2.0 has 52 data elements: 15 Mandatory, 27 Mandatory Where Relevant (R), 3 Optional until dm+d-enabled, 7 Optional. NHS number is R where it exists, otherwise a local patient identifier. Inpatient spell and outpatient attendance identifiers allow linkage to SUS at e-prescribing providers. v1.5 recorded the administration date; v2.0 records only the date dispensed. Enquiries: england.nccis@nhs.net."
+            }
+          },
+          {
+            "type": "item",
+            "name": "D004",
+            "values": {
+              "dataset_name": "Systemic Anti-Cancer Therapy (SACT) Data Set (+ NDRS Cancer Consolidated Data Set)",
+              "dataset_category": "Core",
+              "specification_link": "https://digital.nhs.uk/ndrs/data/data-sets/sact/sact-data-set-v4-documentation/sact-user-guide-v4/sact-user-guide-v4.0",
+              "parent_dataset": "NDRS Cancer Consolidated Data Set",
+              "data_controller": "NHS England (National Disease Registration Service), under the National Disease Registries Directions 2021",
+              "purpose_of_collection": "Audit and quality improvement",
+              "who_submits": "All organisations providing systemic anti-cancer therapy in, or funded by, the NHS in England",
+              "who_uses_it": "NDRS analysts; NHS England (Cancer Drugs Fund evaluation, commissioning); trusts and cancer alliances via NDRS reports; researchers via DARS (National SDE or extract)",
+              "data_flow_summary": "Trust e-prescribing system → monthly CSV upload via the EnCORE API → NDRS (validation, regimen mapping with national pharmacists) → NDRS reports and dashboards; research access via DARS (National SDE or extract)",
+              "status": "Active",
+              "cautions": "Cancer treatment only; supportive drugs such as antiemetics are optional. The drug is recorded by name, not by code: the dm+d code was removed in v4. Primary diagnosis can be implausible, so the cancer registry diagnosis is recommended. v3 and v4 overlap for April to June 2026. Data before July 2014 is less complete",
+              "level_of_data": "Event",
+              "medicines_alignment": "Strong",
+              "tem_drug": "Yes",
+              "tem_dose": "Yes",
+              "tem_route": "Yes",
+              "tem_dates": "Yes",
+              "tem_indication": "Yes",
+              "tem_outcome": "Partial",
+              "medicines_coding": "Mixed",
+              "granularity": "Record level",
+              "patient_identifier_for_linkage": "NHS number at source, pseudonymised in the SDE",
+              "linkable_to_nhs_england_data": "Yes – already a DARS / National SDE product",
+              "population": "Adults and children",
+              "geographical_coverage": "England",
+              "expected_coverage": "All NHS trusts and other providers delivering SACT in, or funded by, the NHS in England; inpatient, day-case, outpatient and community settings, including clinical trial patients",
+              "coverage": "Not known",
+              "known_restricting_factors": "Monthly submission lands two to three months after the treatment month. SACT is supplied as part of the NDRS Cancer Consolidated Data Set rather than as a standalone product. Outcome is limited to an end-of-regimen summary",
+              "time_span": "April 2012 onwards, available up to 4 months behind the present day",
+              "update_frequency": "Monthly",
+              "governance_status": "DARS product available",
+              "how_to_access": "Apply through NHS England (DARS)",
+              "access_link": "https://digital.nhs.uk/services/data-access-request-service-dars/dars-products-and-services/data-set-catalogue/ndrs-cancer-consolidated-data-set",
+              "in_national_sde": "Y",
+              "suggested_linkages_for_outcomes": "Within the consolidated product: cancer registrations (tumour, stage), Rapid Cancer Registrations and Cancer Pathways. Through DARS / the National SDE: HES APC and HES OP, Civil Registrations of Death, ePMA. Other NDRS datasets (e.g. Radiotherapy Data Set) on request",
+              "decision_and_reason": "Core dataset: the national record-level source for anti-cancer medicines, covering drug, dose, route, dates, diagnosis and regimen outcome. Already available through DARS, so it shows what a mature medicines collection looks like",
+              "sources": "Sources R013, R014, R015, R016, R017, R018, R019, R020",
+              "date_checked": "2026-11-27",
+              "conformance_to_specification": "Not yet assessed",
+              "conformance_evidence": "NDRS quality-assures each submission and resolves errors with trusts before acceptance. The dm+d drug code (item 52) was removed in v4 because pilot submissions were inaccurate. A published data profile reports that primary diagnosis is sometimes implausible",
+              "notes": "v4.0 has 60 data items in 7 sections: linkage, demographics and care professional, clinical status, regimen, cycle, drug details, outcome. About 27 Mandatory and 33 Required, with no optional items (counted from the user guide tables). Drug name follows BNF naming; unit and route use SNOMED CT dm+d concepts. Administration date is one of two choices: infusion timestamp or oral dispensed date. Full conformance from 1 July 2026. CancerStats2 has closed; trust reports are now in the NDRS data quality and insight hub. The standalone SACT DARS entry has been withdrawn; SACT is now requested through the NDRS Cancer Consolidated Data Set. Enquiries: NDRSenquiries@nhs.net"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D005",
+            "values": {
+              "dataset_name": "Cancer Drugs Fund data (Blueteq)",
+              "dataset_category": "Clear medicine content"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D006",
+            "values": {
+              "dataset_name": "Innovative Medicines Fund data (Blueteq)",
+              "dataset_category": "Clear medicine content"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D007",
+            "values": {
+              "dataset_name": "NHS England high-cost drugs data (Blueteq) (new)",
+              "dataset_category": "Clear medicine content"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D008",
+            "values": {
+              "dataset_name": "Hepatitis C Register",
+              "dataset_category": "Clear medicine content"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D009",
+            "values": {
+              "dataset_name": "National Immunoglobulin Database",
+              "dataset_category": "Clear medicine content"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D010",
+            "values": {
+              "dataset_name": "National Intestinal Failure Register",
+              "dataset_category": "Clear medicine content"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D011",
+            "values": {
+              "dataset_name": "NHSBSA quarterly medicines collections (for DHSC)",
+              "dataset_category": "Clear medicine content"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D012",
+            "values": {
+              "dataset_name": "Secondary Care Medicines Data (Rx-Info / SCMD) (new)",
+              "dataset_category": "Clear medicine content"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D013",
+            "values": {
+              "dataset_name": "Local formulary minimum dataset",
+              "dataset_category": "Clear medicine content"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D014",
+            "values": {
+              "dataset_name": "Homecare medicines data",
+              "dataset_category": "Clear medicine content"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D015",
+            "values": {
+              "dataset_name": "COVID-19 Electronic Prescribing and Medicines Administration (ePMA) in Secondary Care",
+              "dataset_category": "Clear medicine content"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D016",
+            "values": {
+              "dataset_name": "GPES Data for Pandemic Planning and Research (GDPPR)",
+              "dataset_category": "Clear medicine content"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D017",
+            "values": {
+              "dataset_name": "COVID-19 Vaccination Status",
+              "dataset_category": "Clear medicine content"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D018",
+            "values": {
+              "dataset_name": "COVID-19 Vaccination Adverse Reactions",
+              "dataset_category": "Clear medicine content"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D019",
+            "values": {
+              "dataset_name": "National vaccination register (NHS England, in development) (new)",
+              "dataset_category": "Clear medicine content"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D020",
+            "values": {
+              "dataset_name": "UKHSA healthcare-associated infection (HCAI) and antimicrobial surveillance data (new)",
+              "dataset_category": "Clear medicine content"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D021",
+            "values": {
+              "dataset_name": "Mental Health Services Data Set (MHSDS)",
+              "dataset_category": "Clear medicine content"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D022",
+            "values": {
+              "dataset_name": "UKOSS surveillance of biological agents in pregnancy",
+              "dataset_category": "Clear medicine content"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D023",
+            "values": {
+              "dataset_name": "National Comparative Audit of the use of prophylactic anti-D in pregnancy (2026)",
+              "dataset_category": "Clear medicine content"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D024",
+            "values": {
+              "dataset_name": "Cancer Registration Data (cohort-based studies only)",
+              "dataset_category": "Outcomes and diagnostics"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D025",
+            "values": {
+              "dataset_name": "Cancer Waiting Times (CWT) Data Set",
+              "dataset_category": "Outcomes and diagnostics"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D026",
+            "values": {
+              "dataset_name": "Civil Registrations of Death",
+              "dataset_category": "Outcomes and diagnostics"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D027",
+            "values": {
+              "dataset_name": "Demographics (cohort-based studies only)",
+              "dataset_category": "Outcomes and diagnostics"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D028",
+            "values": {
+              "dataset_name": "Emergency Care Data Set (ECDS)",
+              "dataset_category": "Outcomes and diagnostics"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D029",
+            "values": {
+              "dataset_name": "HES Admitted Patient Care (HES APC)",
+              "dataset_category": "Outcomes and diagnostics"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D030",
+            "values": {
+              "dataset_name": "HES Outpatients (HES OP)",
+              "dataset_category": "Outcomes and diagnostics"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D031",
+            "values": {
+              "dataset_name": "HES Critical Care",
+              "dataset_category": "Outcomes and diagnostics"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D032",
+            "values": {
+              "dataset_name": "HES Accident and Emergency (HES A&E)",
+              "dataset_category": "Outcomes and diagnostics"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D033",
+            "values": {
+              "dataset_name": "Admitted Patient Care Commissioning Data Set (CDS)",
+              "dataset_category": "Outcomes and diagnostics"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D034",
+            "values": {
+              "dataset_name": "Intensive Care National Audit and Research Centre (ICNARC) data",
+              "dataset_category": "Outcomes and diagnostics"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D035",
+            "values": {
+              "dataset_name": "Maternity Services Data Set (MSDS)",
+              "dataset_category": "Outcomes and diagnostics"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D036",
+            "values": {
+              "dataset_name": "National Major Trauma Registry (NMTR)",
+              "dataset_category": "Outcomes and diagnostics"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D037",
+            "values": {
+              "dataset_name": "National clinical databases, registries and audits used by providers of specialised services",
+              "dataset_category": "Outcomes and diagnostics"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D038",
+            "values": {
+              "dataset_name": "National Diabetes Audit (NDA)",
+              "dataset_category": "Outcomes and diagnostics"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D039",
+            "values": {
+              "dataset_name": "National Pregnancy in Diabetes Audit (NPID)",
+              "dataset_category": "Outcomes and diagnostics"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D040",
+            "values": {
+              "dataset_name": "National Maternity and Perinatal Audit (NMPA)",
+              "dataset_category": "Outcomes and diagnostics"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D041",
+            "values": {
+              "dataset_name": "Diagnostic Imaging Data Set (DID)",
+              "dataset_category": "Outcomes and diagnostics"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D042",
+            "values": {
+              "dataset_name": "NDRS Lung Cancer Data Audit (LUCADA)",
+              "dataset_category": "Outcomes and diagnostics"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D043",
+            "values": {
+              "dataset_name": "NDRS National Lung Cancer Audit (NLCA)",
+              "dataset_category": "Outcomes and diagnostics"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D044",
+            "values": {
+              "dataset_name": "NDRS National Radiotherapy Data Set (RTDS)",
+              "dataset_category": "Outcomes and diagnostics"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D045",
+            "values": {
+              "dataset_name": "NDRS Quality of Life of Cancer Survivors in England (breast, colorectal, prostate, non-Hodgkin lymphoma)",
+              "dataset_category": "Outcomes and diagnostics"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D046",
+            "values": {
+              "dataset_name": "NDRS Quality of Life of Colorectal Cancer Survivors in England (PROMS)",
+              "dataset_category": "Outcomes and diagnostics"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D047",
+            "values": {
+              "dataset_name": "NDRS Somatic Molecular Data Set",
+              "dataset_category": "Outcomes and diagnostics"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D048",
+            "values": {
+              "dataset_name": "Trauma Audit and Research Network (TARN) Dataset",
+              "dataset_category": "Outcomes and diagnostics"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D049",
+            "values": {
+              "dataset_name": "Uncurated Low Latency Hospital Data Sets (APC, outpatient, critical care, emergency care) – SUS",
+              "dataset_category": "Outcomes and diagnostics"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D050",
+            "values": {
+              "dataset_name": "Federated Data Platform (FDP)",
+              "dataset_category": "No clear medicines data"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D051",
+            "values": {
+              "dataset_name": "Adult Psychiatric Morbidity Survey (APMS)",
+              "dataset_category": "No clear medicines data"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D052",
+            "values": {
+              "dataset_name": "Adult Social Care Client Level Data Set (ASC-CLD)",
+              "dataset_category": "No clear medicines data"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D053",
+            "values": {
+              "dataset_name": "Alcohol Dependency Dataset",
+              "dataset_category": "No clear medicines data"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D054",
+            "values": {
+              "dataset_name": "Breast and Cosmetic Implant Registry (BCIR)",
+              "dataset_category": "No clear medicines data"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D055",
+            "values": {
+              "dataset_name": "Civil Registrations – Births",
+              "dataset_category": "No clear medicines data"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D056",
+            "values": {
+              "dataset_name": "Community Services Data Set (CSDS)",
+              "dataset_category": "No clear medicines data"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D057",
+            "values": {
+              "dataset_name": "COVID-19 Ethnic Category Data Set",
+              "dataset_category": "No clear medicines data"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D058",
+            "values": {
+              "dataset_name": "COVID-19 Second Generation Surveillance System (SGSS)",
+              "dataset_category": "No clear medicines data"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D059",
+            "values": {
+              "dataset_name": "COVID-19 UK Non-hospital Antigen Testing Results (Pillar 2)",
+              "dataset_category": "No clear medicines data"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D060",
+            "values": {
+              "dataset_name": "General Practice Workforce Data",
+              "dataset_category": "No clear medicines data"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D061",
+            "values": {
+              "dataset_name": "NHS Talking Therapies (formerly IAPT)",
+              "dataset_category": "No clear medicines data"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D062",
+            "values": {
+              "dataset_name": "Mental Health of Children and Young People (MHCYP) survey",
+              "dataset_category": "No clear medicines data"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D063",
+            "values": {
+              "dataset_name": "NDRS Cancer Registration (pre-1995)",
+              "dataset_category": "No clear medicines data"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D064",
+            "values": {
+              "dataset_name": "NDRS National Cancer Diagnosis Audit (NCDA)",
+              "dataset_category": "No clear medicines data"
+            }
+          },
+          {
+            "type": "item",
+            "name": "D065",
+            "values": {
+              "dataset_name": "NDRS National Cancer Patient Experience Survey (CPES)",
+              "dataset_category": "No clear medicines data"
+            }
+          },
+          {
+            "type": "item",
+            "name": "REF01",
+            "values": {
+              "dataset_name": "dm+d (Dictionary of Medicines and Devices)",
+              "dataset_category": "Terminologies and classifications"
+            }
+          },
+          {
+            "type": "item",
+            "name": "REF02",
+            "values": {
+              "dataset_name": "SNOMED CT UK Edition",
+              "dataset_category": "Terminologies and classifications"
+            }
+          },
+          {
+            "type": "item",
+            "name": "REF03",
+            "values": {
+              "dataset_name": "British National Formulary (BNF)",
+              "dataset_category": "Terminologies and classifications"
+            }
+          },
+          {
+            "type": "item",
+            "name": "REF04",
+            "values": {
+              "dataset_name": "BNF codes and BNF–SNOMED mapping",
+              "dataset_category": "Terminologies and classifications"
+            }
+          },
+          {
+            "type": "item",
+            "name": "REF05",
+            "values": {
+              "dataset_name": "ATC classification",
+              "dataset_category": "Terminologies and classifications"
+            }
+          },
+          {
+            "type": "item",
+            "name": "REF06",
+            "values": {
+              "dataset_name": "UCUM (Unified Code for Units of Measure)",
+              "dataset_category": "Terminologies and classifications"
+            }
+          },
+          {
+            "type": "item",
+            "name": "REF07",
+            "values": {
+              "dataset_name": "ICD-10",
+              "dataset_category": "Terminologies and classifications"
+            }
+          },
+          {
+            "type": "item",
+            "name": "REF08",
+            "values": {
+              "dataset_name": "ICD-O-3",
+              "dataset_category": "Terminologies and classifications"
+            }
+          },
+          {
+            "type": "item",
+            "name": "REF09",
+            "values": {
+              "dataset_name": "OPCS-4",
+              "dataset_category": "Terminologies and classifications"
+            }
+          },
+          {
+            "type": "item",
+            "name": "REF10",
+            "values": {
+              "dataset_name": "Organisation Data Service (ODS) codes",
+              "dataset_category": "Terminologies and classifications"
+            }
+          },
+          {
+            "type": "item",
+            "name": "REF11",
+            "values": {
+              "dataset_name": "SACT national regimen list",
+              "dataset_category": "Terminologies and classifications"
+            }
+          },
+          {
+            "type": "item",
+            "name": "REF12",
+            "values": {
+              "dataset_name": "NICE guidance",
+              "dataset_category": "Terminologies and classifications"
+            }
+          }
+        ]
+      },
+      {
+        "key": "resources",
+        "name": "Resources",
+        "rowWord": "resource",
+        "idPrefix": "R",
+        "idWidth": 3,
+        "headings": [
+          {
+            "id": "ungrouped",
+            "label": ""
+          }
+        ],
+        "lists": [],
+        "columns": [
+          {
+            "id": "row_id",
+            "type": "rowId",
+            "label": "Ref ID",
+            "heading": "ungrouped"
+          },
+          {
+            "id": "title",
+            "type": "text",
+            "label": "Title",
+            "heading": "ungrouped"
+          },
+          {
+            "id": "resource_type",
+            "type": "text",
+            "label": "Resource Type",
+            "heading": "ungrouped"
+          },
+          {
+            "id": "datasets_it_supports",
+            "type": "text",
+            "label": "Datasets it supports",
+            "heading": "ungrouped"
+          },
+          {
+            "id": "organisation_author",
+            "type": "text",
+            "label": "Organisation/ Author",
+            "heading": "ungrouped"
+          },
+          {
+            "id": "link",
+            "type": "longText",
+            "label": "Link",
+            "heading": "ungrouped"
+          },
+          {
+            "id": "version_date_published",
+            "type": "text",
+            "label": "Version/ Date Published",
+            "heading": "ungrouped"
+          },
+          {
+            "id": "date_accessed",
+            "type": "date",
+            "label": "Date Accessed",
+            "heading": "ungrouped"
+          },
+          {
+            "id": "link_status",
+            "type": "text",
+            "label": "Link Status",
+            "heading": "ungrouped"
+          },
+          {
+            "id": "notes",
+            "type": "longText",
+            "label": "Notes",
+            "heading": "ungrouped"
+          }
+        ],
+        "retiredColumnIds": [],
+        "nextId": 25,
+        "concept": [
+          {
+            "type": "item",
+            "name": "R001",
+            "values": {
+              "title": "Medicines Dispensed in Primary Care (NHSBSA)",
+              "resource_type": "DARS data set catalogue entry",
+              "datasets_it_supports": "D001",
+              "organisation_author": "NHS England (DARS)",
+              "link": "https://digital.nhs.uk/services/data-access-request-service-dars/dars-products-and-services/data-set-catalogue/medicines-dispensed-in-primary-care-nhsbsa",
+              "version_date_published": "Not stated",
+              "date_accessed": "2026-11-27",
+              "link_status": "Working - 27/11/26"
+            }
+          },
+          {
+            "type": "item",
+            "name": "R002",
+            "values": {
+              "title": "Medicines dispensed in Primary Care NHS Business Services Authority data product",
+              "resource_type": "Data product web page",
+              "datasets_it_supports": "D001",
+              "organisation_author": "NHS England",
+              "link": "https://digital.nhs.uk/data-and-information/data-tools-and-services/data-services/medicines-dispensed-in-primary-care-nhsbsa-data",
+              "version_date_published": "Not stated",
+              "date_accessed": "2026-11-27",
+              "link_status": "Working - 27/11/26"
+            }
+          },
+          {
+            "type": "item",
+            "name": "R003",
+            "values": {
+              "title": "Electronic Prescribing and Medicines Administration (ePMA) in Secondary Care",
+              "resource_type": "DARS data set catalogue entry",
+              "datasets_it_supports": "D002",
+              "organisation_author": "NHS England (DARS)",
+              "link": "https://digital.nhs.uk/services/data-access-request-service-dars/dars-products-and-services/data-set-catalogue/electronic-prescribing-and-medicines-administration-epma-in-secondary-care",
+              "version_date_published": "Not stated",
+              "date_accessed": "2026-11-27",
+              "link_status": "Working - 27/11/26"
+            }
+          },
+          {
+            "type": "item",
+            "name": "R004",
+            "values": {
+              "title": "Secondary care electronic prescribing and medicine administration (ePMA) data collection",
+              "resource_type": "Data collection web page",
+              "datasets_it_supports": "D002",
+              "organisation_author": "NHS England",
+              "link": "https://digital.nhs.uk/data-and-information/data-collections-and-data-sets/data-sets/secondary-care-electronic-prescribing-and-medicine-administration-epma-data-collection",
+              "version_date_published": "Not stated",
+              "date_accessed": "2026-11-27",
+              "link_status": "Working - 27/11/26"
+            }
+          },
+          {
+            "type": "item",
+            "name": "R005",
+            "values": {
+              "title": "Electronic Prescribing And Medicines Administration Data Set - Prescribing",
+              "resource_type": "Data dictionary specification (archived release)",
+              "datasets_it_supports": "D002",
+              "organisation_author": "NHS England (NHS Data Model and Dictionary)",
+              "link": "https://archive.datadictionary.nhs.uk/DD%20Release%20July%202024/data_sets/clinical_data_sets/epma/electronic_prescribing_and_medicines_administration_data_set_-_prescribing.html",
+              "version_date_published": "July 2024 release",
+              "date_accessed": "2026-11-27",
+              "link_status": "Working - 27/11/26",
+              "notes": "Archived release, not the current one. Element counts in D002 come from the July 2026 release"
+            }
+          },
+          {
+            "type": "item",
+            "name": "R006",
+            "values": {
+              "title": "Electronic Prescribing And Medicines Administration Data Set - Medicines Administration",
+              "resource_type": "Data dictionary specification (archived release)",
+              "datasets_it_supports": "D002",
+              "organisation_author": "NHS England (NHS Data Model and Dictionary)",
+              "link": "https://archive.datadictionary.nhs.uk/DD%20Release%20May%202024/data_sets/clinical_data_sets/epma/electronic_prescribing_and_medicines_administration_data_set_-_medicines_administration.html",
+              "version_date_published": "May 2024 release",
+              "date_accessed": "2026-11-27",
+              "link_status": "Working - 27/11/26",
+              "notes": "Archived release, not the current one. Element counts in D002 come from the July 2026 release"
+            }
+          },
+          {
+            "type": "item",
+            "name": "R007",
+            "values": {
+              "title": "DAPB4005: Secondary Care Electronic Prescribing and Medicines Administration (ePMA) Data Collection",
+              "resource_type": "Information standard page",
+              "datasets_it_supports": "D002",
+              "organisation_author": "NHS England (Data Alliance Partnership Board)",
+              "link": "https://digital.nhs.uk/data-and-information/information-standards/governance/latest-activity/standards-and-collections/dapb4005-secondary-care-electronic-prescribing-and-medicines-administration-epma-data-collection",
+              "version_date_published": "DAPB4005",
+              "date_accessed": "2026-11-27",
+              "link_status": "Working - 27/11/26"
+            }
+          },
+          {
+            "type": "item",
+            "name": "R008",
+            "values": {
+              "title": "Drugs Patient Level Contract Monitoring",
+              "resource_type": "Standards directory entry",
+              "datasets_it_supports": "D003",
+              "organisation_author": "NHS England",
+              "link": "https://standards.nhs.uk/published-standards/drugs-patient-level-contract-monitoring",
+              "version_date_published": "DCB2212 v2.0",
+              "date_accessed": "2026-11-27",
+              "link_status": "Working - 27/11/26"
+            }
+          },
+          {
+            "type": "item",
+            "name": "R009",
+            "values": {
+              "title": "DCB2212: Drugs Patient Level Contract Monitoring (DrPLCM) Requirements Specification v1.5",
+              "resource_type": "Requirements specification (PDF)",
+              "datasets_it_supports": "D003",
+              "organisation_author": "NHS England",
+              "link": "https://www.england.nhs.uk/wp-content/uploads/2018/12/14-dcb-2212-dr-plcm-spec-dcb.pdf",
+              "version_date_published": "v1.5, December 2018",
+              "date_accessed": "2026-11-27",
+              "link_status": "Working - 27/11/26",
+              "notes": "Superseded by v2.0 (R011)"
+            }
+          },
+          {
+            "type": "item",
+            "name": "R010",
+            "values": {
+              "title": "Drugs Patient Level Contract Monitoring (DrPLCM): Technical Detail – Specific Data Requirements",
+              "resource_type": "Technical guidance web page",
+              "datasets_it_supports": "D003",
+              "organisation_author": "NHS England",
+              "link": "https://www.england.nhs.uk/publication/drugs-patient-level-contract-monitoring-drplcm-technical-detail-specific-data-requirements/",
+              "version_date_published": "Not stated",
+              "date_accessed": "2026-11-27",
+              "link_status": "Working - 27/11/26"
+            }
+          },
+          {
+            "type": "item",
+            "name": "R011",
+            "values": {
+              "title": "DCB2212: Drugs Patient Level Contract Monitoring (DrPLCM) Requirements Specification v2.0",
+              "resource_type": "Requirements specification (PDF)",
+              "datasets_it_supports": "D003",
+              "organisation_author": "NHS England",
+              "link": "https://digital.nhs.uk/binaries/content/assets/website-assets/isce/contract-monitoring/version-2.0/2212742020specification.pdf",
+              "version_date_published": "v2.0; effective 1 September 2021",
+              "date_accessed": "2026-11-27",
+              "link_status": "Working - 27/11/26",
+              "notes": "Current version"
+            }
+          },
+          {
+            "type": "item",
+            "name": "R012",
+            "values": {
+              "title": "Drugs Patient Level Contract Monitoring: Information Standards Notice",
+              "resource_type": "Information Standards Notice",
+              "datasets_it_supports": "D003",
+              "organisation_author": "NHS England",
+              "link": "https://standards.nhs.uk/information-standards-notice/drugs-patient-level-contract-monitoring",
+              "version_date_published": "DCB2212 v2.0",
+              "date_accessed": "2026-11-27",
+              "link_status": "Working - 27/11/26",
+              "notes": "Not supplied; used for D003 Who submits"
+            }
+          },
+          {
+            "type": "item",
+            "name": "R013",
+            "values": {
+              "title": "SACT user guide v4.0.2",
+              "resource_type": "User guide (web)",
+              "datasets_it_supports": "D004",
+              "organisation_author": "NHS England (National Disease Registration Service)",
+              "link": "https://digital.nhs.uk/ndrs/data/data-sets/sact/sact-data-set-v4-documentation/sact-user-guide-v4/sact-user-guide-v4.0",
+              "version_date_published": "v4.0.2, 26 November 2025",
+              "date_accessed": "2026-11-27",
+              "link_status": "Working - 27/11/26",
+              "notes": "The web version is v4.0.2; the PDF (R015) is v4.0.3"
+            }
+          },
+          {
+            "type": "item",
+            "name": "R014",
+            "values": {
+              "title": "Systemic Anti-Cancer Therapy (SACT) data set",
+              "resource_type": "Data set web page",
+              "datasets_it_supports": "D004",
+              "organisation_author": "NHS England (National Disease Registration Service)",
+              "link": "https://digital.nhs.uk/ndrs/data/data-sets/sact",
+              "version_date_published": "Not stated",
+              "date_accessed": "2026-11-27",
+              "link_status": "Working - 27/11/26"
+            }
+          },
+          {
+            "type": "item",
+            "name": "R015",
+            "values": {
+              "title": "Systemic Anti-Cancer Therapy (SACT) data set User Guide v4.0.3",
+              "resource_type": "User guide (PDF)",
+              "datasets_it_supports": "D004",
+              "organisation_author": "NHS England (National Disease Registration Service)",
+              "link": "https://digital.nhs.uk/binaries/content/assets/website-assets/national-disease-registration-service/sact/dapb1533-sact---user-guide-v4.0.3.pdf",
+              "version_date_published": "v4.0.3 (DAPB1533 Amd 20/2025), 2 July 2026",
+              "date_accessed": "2026-11-27",
+              "link_status": "Working - 27/11/26",
+              "notes": "Version table says 02 July 2026 in the PDF but 02 Jun 2026 on the web page"
+            }
+          },
+          {
+            "type": "item",
+            "name": "R016",
+            "values": {
+              "title": "Data Resource Profile: The Systemic Anti-Cancer Therapy (SACT) dataset",
+              "resource_type": "Peer-reviewed journal article",
+              "datasets_it_supports": "D004",
+              "organisation_author": "Bright CJ et al., International Journal of Epidemiology",
+              "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7426029/",
+              "version_date_published": "2020",
+              "date_accessed": "2026-11-27",
+              "link_status": "Working - 27/11/26",
+              "notes": "Not supplied; used for D004 Cautions and Conformance evidence (diagnosis data quality)"
+            }
+          },
+          {
+            "type": "item",
+            "name": "R017",
+            "values": {
+              "title": "Understanding the Systemic Anti-Cancer Therapy (SACT) Dataflow",
+              "resource_type": "Guidance document (Word download)",
+              "datasets_it_supports": "D004",
+              "organisation_author": "National Cancer Audit Collaborating Centre (NATCAN)",
+              "link": "https://www.natcan.org.uk/wp-content/uploads/2026/01/Understanding-SACT-Data-Flow-V3.docx",
+              "version_date_published": "V3, January 2026",
+              "date_accessed": "2026-11-27",
+              "link_status": "Working - 27/11/26",
+              "notes": "Not supplied; used for D004 Data flow summary. Downloads a file"
+            }
+          },
+          {
+            "type": "item",
+            "name": "R018",
+            "values": {
+              "title": "NDRS Cancer Consolidated Data Set",
+              "resource_type": "DARS data set catalogue entry",
+              "datasets_it_supports": "D004",
+              "organisation_author": "NHS England (DARS)",
+              "link": "https://digital.nhs.uk/services/data-access-request-service-dars/dars-products-and-services/data-set-catalogue/ndrs-cancer-consolidated-data-set",
+              "version_date_published": "Not stated",
+              "date_accessed": "2026-11-27",
+              "link_status": "Working - 27/11/26",
+              "notes": "Replaces the standalone SACT DARS entry (404 on 27/11/26). Used for D004 Time span, Access Link, Linkable, In National SDE"
+            }
+          },
+          {
+            "type": "item",
+            "name": "R019",
+            "values": {
+              "title": "Systemic Anti-Cancer Therapy Data Set",
+              "resource_type": "Standards directory entry",
+              "datasets_it_supports": "D004",
+              "organisation_author": "NHS England",
+              "link": "https://standards.nhs.uk/published-standards/systemic-anticancer-therapy-data-set",
+              "version_date_published": "DCB1533 Amd 22/2025; published 14 July 2025",
+              "date_accessed": "2026-11-27",
+              "link_status": "Working - 27/11/26",
+              "notes": "Not supplied; reference number differs from the user guide (DAPB1533 Amd 20/2025)"
+            }
+          },
+          {
+            "type": "item",
+            "name": "R020",
+            "values": {
+              "title": "Systemic Anti-Cancer Therapy Data Set: Information Standards Notice",
+              "resource_type": "Information Standards Notice",
+              "datasets_it_supports": "D004",
+              "organisation_author": "NHS England",
+              "link": "https://standards.nhs.uk/information-standards-notice/systemic-anticancer-therapy-data-set",
+              "version_date_published": "DCB1533 Amd 22/2025; full conformance 1 July 2026",
+              "date_accessed": "2026-11-27",
+              "link_status": "Working - 27/11/26",
+              "notes": "Not supplied; used for D004 conformance date"
+            }
+          },
+          {
+            "type": "item",
+            "name": "R021",
+            "values": {
+              "title": "BHF Data Science Centre Dataset Summary Dashboard (CVD-COVID-UK/COVID-IMPACT)",
+              "resource_type": "Interactive dashboard",
+              "datasets_it_supports": "D001, D002",
+              "organisation_author": "BHF Data Science Centre (HDR UK)",
+              "link": "https://bhf-dsc-hds.shinyapps.io/cvd-covid-tre-dashboard/",
+              "version_date_published": "Figures as of November 2025",
+              "date_accessed": "2026-11-27",
+              "link_status": "Working - 27/11/26",
+              "notes": "Not supplied; used for D001 Coverage and Conformance evidence, and D002 Conformance evidence (COVID-19 ePMA collection)"
+            }
+          },
+          {
+            "type": "item",
+            "name": "R022",
+            "values": {
+              "title": "NHS Data Model and Dictionary: EPMA data sets (July 2026 release)",
+              "resource_type": "Data dictionary specification (archived release)",
+              "datasets_it_supports": "D002",
+              "organisation_author": "NHS England (NHS Data Model and Dictionary)",
+              "link": "https://archive.datadictionary.nhs.uk/DD%20Release%20July%202026/data_sets/clinical_data_sets/epma/epma.html",
+              "version_date_published": "July 2026 release (archive at 15/07/2026)",
+              "date_accessed": "2026-11-27",
+              "link_status": "Working - 27/11/26",
+              "notes": "Not supplied; current release used for the D002 element counts. Replaces R005 and R006 as the up-to-date reference"
+            }
+          },
+          {
+            "type": "item",
+            "name": "R023",
+            "values": {
+              "title": "The National Commissioning Data Repository (NCDR)",
+              "resource_type": "Service web page",
+              "datasets_it_supports": "D003",
+              "organisation_author": "NHS Arden & GEM CSU",
+              "link": "https://www.ardengemcsu.nhs.uk/services/business-intelligence/ncdr/",
+              "version_date_published": "Not stated",
+              "date_accessed": "2026-11-27",
+              "link_status": "Working - 27/11/26",
+              "notes": "Not supplied; used for D003 Data flow summary (DrPLCM flows into the NCDR)"
+            }
+          },
+          {
+            "type": "item",
+            "name": "R024",
+            "values": {
+              "title": "MED MAP in-person event, 12 November 2026: feedback notes and transcript",
+              "resource_type": "Internal meeting notes",
+              "datasets_it_supports": "D002, D003",
+              "organisation_author": "MED MAP project team (PRSB / Ramsey Systems)",
+              "link": "None (internal, not published)",
+              "version_date_published": "12 November 2026",
+              "date_accessed": "2026-11-27",
+              "link_status": "NA",
+              "notes": "Used for D002 Notes and D003 Conformance evidence; points are unverified"
+            }
+          }
+        ]
+      },
+      {
+        "key": "lists",
+        "name": "Lists",
+        "rowWord": "list",
+        "idPrefix": "L",
+        "idWidth": 3,
+        "headings": [
+          {
+            "id": "ungrouped",
+            "label": ""
+          }
+        ],
+        "lists": [],
+        "columns": [
+          {
+            "id": "row_id",
+            "type": "rowId",
+            "label": "ID",
+            "heading": "ungrouped"
+          },
+          {
+            "id": "dataset_category",
+            "type": "text",
+            "label": "Dataset category",
+            "heading": "ungrouped"
+          },
+          {
+            "id": "purpose_of_collection",
+            "type": "text",
+            "label": "Purpose of collection",
+            "heading": "ungrouped"
+          },
+          {
+            "id": "status",
+            "type": "text",
+            "label": "Status",
+            "heading": "ungrouped"
+          },
+          {
+            "id": "level_of_data",
+            "type": "text",
+            "label": "Level of data",
+            "heading": "ungrouped"
+          },
+          {
+            "id": "medicines_alignment",
+            "type": "text",
+            "label": "Medicines alignment",
+            "heading": "ungrouped"
+          },
+          {
+            "id": "tem_values",
+            "type": "text",
+            "label": "TEM values",
+            "heading": "ungrouped"
+          },
+          {
+            "id": "medicines_coding",
+            "type": "text",
+            "label": "Medicines coding",
+            "heading": "ungrouped"
+          },
+          {
+            "id": "granularity",
+            "type": "text",
+            "label": "Granularity",
+            "heading": "ungrouped"
+          },
+          {
+            "id": "patient_identifier_for_linkage",
+            "type": "text",
+            "label": "Patient identifier for linkage",
+            "heading": "ungrouped"
+          },
+          {
+            "id": "linkable_to_nhs_england_data",
+            "type": "text",
+            "label": "Linkable to NHS England data",
+            "heading": "ungrouped"
+          },
+          {
+            "id": "population",
+            "type": "text",
+            "label": "Population",
+            "heading": "ungrouped"
+          },
+          {
+            "id": "geographical_coverage",
+            "type": "text",
+            "label": "Geographical coverage",
+            "heading": "ungrouped"
+          },
+          {
+            "id": "governance_status",
+            "type": "text",
+            "label": "Governance status",
+            "heading": "ungrouped"
+          },
+          {
+            "id": "how_to_access",
+            "type": "text",
+            "label": "How to access",
+            "heading": "ungrouped"
+          },
+          {
+            "id": "in_national_sde",
+            "type": "text",
+            "label": "In National SDE",
+            "heading": "ungrouped"
+          },
+          {
+            "id": "conformance_to_specification",
+            "type": "text",
+            "label": "Conformance to specification",
+            "heading": "ungrouped"
+          }
+        ],
+        "retiredColumnIds": [],
+        "nextId": 9,
+        "concept": [
+          {
+            "type": "item",
+            "name": "L001",
+            "values": {
+              "dataset_category": "Core",
+              "purpose_of_collection": "Direct care",
+              "status": "Active",
+              "level_of_data": "Event",
+              "medicines_alignment": "Strong",
+              "tem_values": "Yes",
+              "medicines_coding": "dm+d",
+              "granularity": "Record level",
+              "patient_identifier_for_linkage": "NHS number at source, pseudonymised in the SDE",
+              "linkable_to_nhs_england_data": "Yes – already a DARS / National SDE product",
+              "population": "Adults",
+              "geographical_coverage": "England",
+              "governance_status": "DARS product available",
+              "how_to_access": "Apply through NHS England (DARS)",
+              "in_national_sde": "Y",
+              "conformance_to_specification": "Conforms"
+            }
+          },
+          {
+            "type": "item",
+            "name": "L002",
+            "values": {
+              "dataset_category": "Clear medicine content",
+              "purpose_of_collection": "Payment and contract monitoring",
+              "status": "Discontinued",
+              "level_of_data": "Episode",
+              "medicines_alignment": "Weak",
+              "tem_values": "Partial",
+              "medicines_coding": "BNF",
+              "granularity": "Aggregated",
+              "patient_identifier_for_linkage": "Pseudonymised",
+              "linkable_to_nhs_england_data": "Possible – governance work needed",
+              "population": "Children",
+              "geographical_coverage": "England and Wales",
+              "governance_status": "Governance in place, not yet a DARS product",
+              "how_to_access": "Apply to another organisation",
+              "in_national_sde": "N",
+              "conformance_to_specification": "Partly conforms"
+            }
+          },
+          {
+            "type": "item",
+            "name": "L003",
+            "values": {
+              "dataset_category": "Outcomes and diagnostics",
+              "purpose_of_collection": "Commissioning",
+              "status": "Not known",
+              "level_of_data": "Domain",
+              "medicines_alignment": "Not known",
+              "tem_values": "No",
+              "medicines_coding": "SNOMED CT",
+              "granularity": "Not known",
+              "patient_identifier_for_linkage": "Local identifier",
+              "linkable_to_nhs_england_data": "No",
+              "population": "Neonates",
+              "geographical_coverage": "UK",
+              "governance_status": "Governance work needed",
+              "how_to_access": "Open data, no application needed",
+              "in_national_sde": "Not known",
+              "conformance_to_specification": "Does not conform"
+            }
+          },
+          {
+            "type": "item",
+            "name": "L004",
+            "values": {
+              "dataset_category": "No clear medicines data",
+              "purpose_of_collection": "Audit and quality improvement",
+              "level_of_data": "Mixed",
+              "tem_values": "Not known",
+              "medicines_coding": "Other coded",
+              "patient_identifier_for_linkage": "None",
+              "linkable_to_nhs_england_data": "Not known",
+              "population": "Adults and children",
+              "geographical_coverage": "Other UK nation",
+              "governance_status": "No governance in place",
+              "how_to_access": "Not currently available for research",
+              "conformance_to_specification": "Not yet assessed"
+            }
+          },
+          {
+            "type": "item",
+            "name": "L005",
+            "values": {
+              "dataset_category": "Terminologies and classifications",
+              "purpose_of_collection": "Regulatory",
+              "level_of_data": "Not known",
+              "medicines_coding": "Free text",
+              "patient_identifier_for_linkage": "Not known",
+              "population": "All ages",
+              "geographical_coverage": "Regional",
+              "governance_status": "Not known",
+              "how_to_access": "Not known"
+            }
+          },
+          {
+            "type": "item",
+            "name": "L006",
+            "values": {
+              "purpose_of_collection": "Research",
+              "medicines_coding": "Mixed",
+              "population": "Not known",
+              "geographical_coverage": "Local"
+            }
+          },
+          {
+            "type": "item",
+            "name": "L007",
+            "values": {
+              "purpose_of_collection": "Other",
+              "medicines_coding": "Not known",
+              "geographical_coverage": "Not known"
+            }
+          },
+          {
+            "type": "item",
+            "name": "L008",
+            "values": {
+              "purpose_of_collection": "Not known"
+            }
+          }
+        ]
+      }
+    ],
+    "tabOrder": [
+      "",
+      "inventory",
+      "resources",
+      "lists"
+    ]
+  },
+  "acceptedIssues": {},
+  "concept": [
+    {
+      "type": "item",
+      "name": "G001",
+      "values": {
+        "column": "ID",
+        "group": "Identity",
+        "what_it_records": "Unique inventory reference for each row, e.g. D001",
+        "allowed_values": "D + three digits for datasets (D001); REF + two digits for reference code lists (REF01); R + three digits for resources on the Resources sheet (R001). Never changed or reused",
+        "mandatory": "Yes",
+        "why_it_is_needed": "Stable reference for each row, used across project documents and in published web addresses"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G002",
+      "values": {
+        "column": "Dataset name",
+        "group": "Identity",
+        "what_it_records": "Official name and abbreviation, plus any informal names, e.g. Drugs Patient Level Contract Monitoring (DrPLCM), \"High Cost Drugs\"",
+        "allowed_values": "Free text",
+        "mandatory": "Yes",
+        "why_it_is_needed": "A single reference across the project; lets readers find a dataset by the name they know"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G003",
+      "values": {
+        "column": "Dataset category",
+        "group": "Identity",
+        "what_it_records": "Which inventory group the dataset belongs to",
+        "allowed_values": "Core / Clear medicine content / Outcomes and diagnostics / No clear medicines data / Terminologies and classifications",
+        "mandatory": "Yes",
+        "why_it_is_needed": "Shows where effort is focused and how relevant the dataset is to medicines research"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G004",
+      "values": {
+        "column": "Specification link",
+        "group": "Identity",
+        "what_it_records": "Web link to the dataset specification or data dictionary",
+        "allowed_values": "Free text (web link)",
+        "mandatory": "Yes",
+        "why_it_is_needed": "Lets users go straight to the authoritative definition"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G005",
+      "values": {
+        "column": "Parent dataset",
+        "group": "Identity",
+        "what_it_records": "The wider collection this belongs to, e.g. HES for HES APC",
+        "allowed_values": "Free text",
+        "mandatory": "No",
+        "why_it_is_needed": "Groups sub-collections"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G006",
+      "values": {
+        "column": "Data controller",
+        "group": "Identity",
+        "what_it_records": "The organisation(s) legally responsible for the data",
+        "allowed_values": "Free text",
+        "mandatory": "Yes",
+        "why_it_is_needed": "Uses the legal term; shows who decides how the data is used and approves access"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G007",
+      "values": {
+        "column": "Purpose of collection",
+        "group": "Purpose",
+        "what_it_records": "Why the dataset exists",
+        "allowed_values": "Direct care / Payment and contract monitoring / Commissioning / Audit and quality improvement / Regulatory / Research / Other / Not known",
+        "mandatory": "Yes",
+        "why_it_is_needed": "Explains gaps and biases; affects research approval"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G008",
+      "values": {
+        "column": "Who submits",
+        "group": "Purpose",
+        "what_it_records": "Organisations providing the data",
+        "allowed_values": "Free text",
+        "mandatory": "No",
+        "why_it_is_needed": "Route for quality feedback"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G009",
+      "values": {
+        "column": "Who uses it",
+        "group": "Purpose",
+        "what_it_records": "Current users of the data",
+        "allowed_values": "Free text",
+        "mandatory": "No",
+        "why_it_is_needed": "Shows existing demand and expertise"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G010",
+      "values": {
+        "column": "Data flow summary",
+        "group": "Purpose",
+        "what_it_records": "One-line flow, e.g. Trust → NHS England → DARS",
+        "allowed_values": "Free text",
+        "mandatory": "No",
+        "why_it_is_needed": "Light lineage for every dataset"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G011",
+      "values": {
+        "column": "Status",
+        "group": "Purpose",
+        "what_it_records": "Whether the dataset is still collected",
+        "allowed_values": "Active / Discontinued / Not known",
+        "mandatory": "No",
+        "why_it_is_needed": "Is it still usable?"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G012",
+      "values": {
+        "column": "Cautions",
+        "group": "Purpose",
+        "what_it_records": "Things to be wary of, e.g. changes in clinical coding over time, or overlap with other datasets",
+        "allowed_values": "Free text",
+        "mandatory": "No",
+        "why_it_is_needed": "Prevents misinterpretation and double counting"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G013",
+      "values": {
+        "column": "Level of data",
+        "group": "Content",
+        "what_it_records": "Whether records are events, episodes or summaries",
+        "allowed_values": "Event / Episode / Domain / Mixed / Not known",
+        "mandatory": "No",
+        "why_it_is_needed": "How hard it is to build therapeutic episodes"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G014",
+      "values": {
+        "column": "Medicines alignment",
+        "group": "Content",
+        "what_it_records": "Strong: drug and date at least, ideally dose and route. Weak: medicines indirect or a key element missing",
+        "allowed_values": "Strong / Weak / Not known",
+        "mandatory": "Yes",
+        "why_it_is_needed": "Main screening test"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G015",
+      "values": {
+        "column": "TEM: Drug",
+        "group": "TEM fields",
+        "what_it_records": "Is the medicine recorded?",
+        "allowed_values": "Yes / Partial / No / Not known",
+        "mandatory": "No",
+        "why_it_is_needed": "Maps the dataset onto the Therapeutic Episode Model"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G016",
+      "values": {
+        "column": "TEM: Dose",
+        "group": "TEM fields",
+        "what_it_records": "Is the dose recorded?",
+        "allowed_values": "Yes / Partial / No / Not known",
+        "mandatory": "No",
+        "why_it_is_needed": "As above"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G017",
+      "values": {
+        "column": "TEM: Route",
+        "group": "TEM fields",
+        "what_it_records": "Is the route recorded?",
+        "allowed_values": "Yes / Partial / No / Not known",
+        "mandatory": "No",
+        "why_it_is_needed": "As above"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G018",
+      "values": {
+        "column": "TEM: Dates",
+        "group": "TEM fields",
+        "what_it_records": "Are start, stop or administration dates recorded?",
+        "allowed_values": "Yes / Partial / No / Not known",
+        "mandatory": "No",
+        "why_it_is_needed": "As above"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G019",
+      "values": {
+        "column": "TEM: Indication",
+        "group": "TEM fields",
+        "what_it_records": "Is the reason for the medicine recorded?",
+        "allowed_values": "Yes / Partial / No / Not known",
+        "mandatory": "No",
+        "why_it_is_needed": "As above"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G020",
+      "values": {
+        "column": "TEM: Outcome",
+        "group": "TEM fields",
+        "what_it_records": "Are outcomes recorded in the dataset itself?",
+        "allowed_values": "Yes / Partial / No / Not known",
+        "mandatory": "No",
+        "why_it_is_needed": "As above"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G021",
+      "values": {
+        "column": "Medicines coding",
+        "group": "Content",
+        "what_it_records": "How the medicine is coded",
+        "allowed_values": "dm+d / BNF / SNOMED CT / Other coded / Free text / Mixed / Not known",
+        "mandatory": "No",
+        "why_it_is_needed": "Shows mapping effort for the dm+d work"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G022",
+      "values": {
+        "column": "Granularity",
+        "group": "Content",
+        "what_it_records": "Whether the data holds individual records or only totals",
+        "allowed_values": "Record level / Aggregated / Not known",
+        "mandatory": "Yes",
+        "why_it_is_needed": "Shows whether patient-level analysis and linkage are possible"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G023",
+      "values": {
+        "column": "Patient identifier for linkage",
+        "group": "Content",
+        "what_it_records": "How patients are identified, e.g. NHS number at source, pseudonymised in the SDE",
+        "allowed_values": "NHS number at source, pseudonymised in the SDE / Pseudonymised / Local identifier / None / Not known",
+        "mandatory": "If Granularity is \"Record level\"",
+        "why_it_is_needed": "Linkage depends on it"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G024",
+      "values": {
+        "column": "Linkable to NHS England data",
+        "group": "Access and governance",
+        "what_it_records": "Whether the dataset can already be linked to other NHS England datasets (e.g. HES, deaths) because the governance is in place",
+        "allowed_values": "Yes – already a DARS / National SDE product / Possible – governance work needed / No / Not known",
+        "mandatory": "No",
+        "why_it_is_needed": "Shows which datasets can be linked to outcomes now, and which need governance work first"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G025",
+      "values": {
+        "column": "Population",
+        "group": "Coverage",
+        "what_it_records": "The age groups covered",
+        "allowed_values": "Adults / Children / Neonates / Adults and children / All ages / Not known",
+        "mandatory": "No",
+        "why_it_is_needed": "The PID scope includes all three age groups"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G026",
+      "values": {
+        "column": "Geographical coverage",
+        "group": "Coverage",
+        "what_it_records": "The countries or regions the dataset covers",
+        "allowed_values": "England / England and Wales / UK / Other UK nation / Regional / Local / Not known",
+        "mandatory": "No",
+        "why_it_is_needed": "Shows whether the data suits national, UK-wide or regional studies"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G027",
+      "values": {
+        "column": "Expected coverage",
+        "group": "Coverage",
+        "what_it_records": "Who should be submitting, e.g. all acute NHS trusts, with or without independent sector",
+        "allowed_values": "Free text",
+        "mandatory": "No",
+        "why_it_is_needed": "Baseline for judging actual coverage"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G028",
+      "values": {
+        "column": "Coverage",
+        "group": "Coverage",
+        "what_it_records": "% of expected submitters actually submitting; known gaps",
+        "allowed_values": "Free text",
+        "mandatory": "No",
+        "why_it_is_needed": "Shows reliability"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G029",
+      "values": {
+        "column": "Known restricting factors",
+        "group": "Coverage",
+        "what_it_records": "Why coverage is below expected, and when improvement may occur",
+        "allowed_values": "Free text",
+        "mandatory": "No",
+        "why_it_is_needed": "Explains gaps; feeds the improvement roadmap"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G030",
+      "values": {
+        "column": "Time span",
+        "group": "Coverage",
+        "what_it_records": "Dates covered",
+        "allowed_values": "Free text",
+        "mandatory": "No",
+        "why_it_is_needed": "Shows how far back data goes, for outcome follow-up"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G031",
+      "values": {
+        "column": "Update frequency",
+        "group": "Coverage",
+        "what_it_records": "How often it is refreshed",
+        "allowed_values": "Free text",
+        "mandatory": "No",
+        "why_it_is_needed": "Shows how current the data is"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G032",
+      "values": {
+        "column": "Governance status",
+        "group": "Access and governance",
+        "what_it_records": "What governance is in place, and what is needed to make it a DARS linkage product. Provisional until agreed with NHS England",
+        "allowed_values": "DARS product available / Governance in place, not yet a DARS product / Governance work needed / No governance in place / Not known",
+        "mandatory": "Yes",
+        "why_it_is_needed": "Shows the work needed to make each dataset available for research"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G033",
+      "values": {
+        "column": "How to access",
+        "group": "Access and governance",
+        "what_it_records": "How a researcher applies for the data, with a link to the application or enquiries page",
+        "allowed_values": "Apply through NHS England (DARS) / Apply to another organisation (name it) / Open data, no application needed / Not currently available for research / Not known",
+        "mandatory": "Yes",
+        "why_it_is_needed": "Tells readers what to do next, in plain terms"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G034",
+      "values": {
+        "column": "Access link",
+        "group": "Access and governance",
+        "what_it_records": "Web link to the page where researchers apply for the data, or to the owner's data enquiries page if there is no application route",
+        "allowed_values": "Free text (web link)",
+        "mandatory": "No",
+        "why_it_is_needed": "Takes readers straight to the right place to request access"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G035",
+      "values": {
+        "column": "In National SDE",
+        "group": "Access and governance",
+        "what_it_records": "Whether the dataset is already in the National Secure Data Environment",
+        "allowed_values": "Y / N / Not known",
+        "mandatory": "No",
+        "why_it_is_needed": "Shows which datasets can be analysed in the SDE now"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G036",
+      "values": {
+        "column": "Suggested linkages for outcomes",
+        "group": "Access and governance",
+        "what_it_records": "The most useful datasets to link with to determine clinical outcomes. Onboarded datasets can generally be linked to most other onboarded datasets",
+        "allowed_values": "Free text",
+        "mandatory": "No",
+        "why_it_is_needed": "Keeps outcomes in view while focusing on medicines datasets"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G037",
+      "values": {
+        "column": "Decision and reason",
+        "group": "Audit",
+        "what_it_records": "Why the dataset was taken forward, kept on the long list or excluded",
+        "allowed_values": "Free text",
+        "mandatory": "Yes",
+        "why_it_is_needed": "Shows every dataset was considered"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G038",
+      "values": {
+        "column": "Sources",
+        "group": "Audit",
+        "what_it_records": "Resource IDs from the Resources sheet (e.g. R005, R006), or links",
+        "allowed_values": "Free text",
+        "mandatory": "Yes",
+        "why_it_is_needed": "Makes each entry verifiable"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G039",
+      "values": {
+        "column": "Date checked",
+        "group": "Audit",
+        "what_it_records": "Date the entry was last checked (DD/MM/YYYY)",
+        "allowed_values": "Date",
+        "mandatory": "Yes",
+        "why_it_is_needed": "Shows when the entry needs refreshing"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G040",
+      "values": {
+        "column": "Conformance to specification",
+        "group": "Audit",
+        "what_it_records": "Whether the actual data conforms to its specification, e.g. mandatory fields filled in and codes valid",
+        "allowed_values": "Conforms / Partly conforms / Does not conform / Not yet assessed",
+        "mandatory": "No",
+        "why_it_is_needed": "Shows whether the data matches what the specification promises"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G041",
+      "values": {
+        "column": "Conformance evidence",
+        "group": "Audit",
+        "what_it_records": "What the conformance rating is based on, with source and date, e.g. completeness figures or SDE checks",
+        "allowed_values": "Free text",
+        "mandatory": "No",
+        "why_it_is_needed": "Makes the conformance rating verifiable"
+      }
+    },
+    {
+      "type": "item",
+      "name": "G042",
+      "values": {
+        "column": "Notes",
+        "group": "Audit",
+        "what_it_records": "Anything longer, including version information",
+        "allowed_values": "Free text",
+        "mandatory": "No",
+        "why_it_is_needed": "Keeps other cells short"
+      }
+    }
+  ]
+}
