@@ -1,0 +1,48 @@
+{
+  "packageType": "datasetInventory",
+  "version": "0.1.0",
+  "nextId": 1,
+  "name": "test",
+  "description": "",
+  "inventory": {
+    "formatVersion": 1,
+    "idPrefix": "D",
+    "idWidth": 3,
+    "headings": [
+      {
+        "id": "identity",
+        "label": "Identity"
+      }
+    ],
+    "lists": [],
+    "columns": [
+      {
+        "id": "row_id",
+        "type": "rowId",
+        "label": "ID",
+        "heading": "identity",
+        "description": "Inventory reference, e.g. D001",
+        "rationale": "Stable reference for each row"
+      },
+      {
+        "id": "dataset_name",
+        "type": "text",
+        "label": "Dataset name",
+        "heading": "identity",
+        "required": true,
+        "description": "Official name and abbreviation",
+        "allowedValues": "Free text",
+        "rationale": "Single reference across the project"
+      }
+    ],
+    "retiredColumnIds": [],
+    "guide": {
+      "intro": "",
+      "rules": []
+    },
+    "earlierVersions": [],
+    "publishHistory": []
+  },
+  "acceptedIssues": {},
+  "concept": []
+}
