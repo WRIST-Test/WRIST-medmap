@@ -1,6 +1,6 @@
 {
   "packageType": "datasetInventory",
-  "version": "0.0.1",
+  "version": "1.0.0",
   "nextId": 43,
   "name": "test-1",
   "description": "",
@@ -65,7 +65,13 @@
       "rules": []
     },
     "earlierVersions": [],
-    "publishHistory": [],
+    "publishHistory": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "notes": "First publication version (test)."
+      }
+    ],
     "tab": {
       "key": "",
       "name": "Guide",
