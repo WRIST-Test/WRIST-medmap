@@ -1,6 +1,6 @@
 {
   "packageType": "datasetInventory",
-  "version": "0.0.6",
+  "version": "0.0.7",
   "nextId": 69,
   "name": "medmap-dataset-inventory",
   "description": "Making secondary care medicines data research ready (MEDMAP): https://theprsb.org/medmap/",
@@ -582,6 +582,11 @@
         "version": "0.0.6",
         "date": "2026-12-02",
         "notes": "James and Ellie test"
+      },
+      {
+        "version": "0.0.7",
+        "date": "2026-12-14",
+        "notes": "Test"
       }
     ]
   },
